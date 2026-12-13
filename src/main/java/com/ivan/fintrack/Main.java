@@ -8,6 +8,12 @@ package com.ivan.fintrack;
 public class Main {
 
     public static void main(String[] args) {
-        System.out.println("FinTrack listo para empezar.");
+        //Imprime los separadores ==
+        System.out.println("=====================================");
+        //Imprime el nombre de la aplicación y la versión
+        System.out.println("\t FinTrack v0.1");
+        //Imprime el eslogan de la aplicación
+        System.out.println("\tTu dinero bajo control");
+        System.out.println("=====================================");
     }
 }
