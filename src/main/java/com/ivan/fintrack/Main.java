@@ -15,5 +15,16 @@ public class Main {
         //Imprime el eslogan de la aplicación
         System.out.println("\tTu dinero bajo control");
         System.out.println("=====================================");
+
+        String titular = "Ana López";
+        String cuenta = "FT-0001";
+        long saldo = 150075L;
+        Boolean activa = true;
+
+        System.out.println("Titular: " + titular);
+        System.out.println("Cuenta: " + cuenta);
+        System.out.println("Saldo (centavos): " + saldo);
+        System.out.println("Activa: " + activa);
+
     }
 }
